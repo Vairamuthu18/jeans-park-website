@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections — Jeans Park | Men's Fashion in Aruppukkottai</title>
+  <meta name="description" content="Browse our complete collection of jeans, shirts, t-shirts, casual wear and daily wear. Premium quality at affordable prices at Jeans Park, Aruppukkottai." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-wrapper">
+      <a href="index.html" class="nav-logo">Jeans<span>Park</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="collections.html" class="active">Collections</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">›</span>
+        <span class="current">Collections</span>
+      </div>
+      <span class="section-label">Shop Now</span>
+      <h1>Our <span class="text-gold">Collections</span></h1>
+      <p>Premium men's fashion at prices that fit every budget.</p>
+    </div>
+  </div>
+
+  <!-- Filter & Products -->
+  <section>
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="filter-tabs fade-in">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="jeans">Jeans</button>
+        <button class="filter-tab" data-filter="shirts">Casual Shirts</button>
+        <button class="filter-tab" data-filter="tshirts">T-Shirts</button>
+        <button class="filter-tab" data-filter="daily">Daily Wear</button>
+        <button class="filter-tab" data-filter="combo">Budget Combos</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- Jeans -->
+        <div class="product-card fade-in" data-category="jeans">
+          <span class="product-badge badge-new">New</span>
+          <div class="product-card-image">
+            <img src="images/category-jeans.png" alt="Slim Fit Dark Wash Jeans" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Slim Fit Dark Wash</h3>
+            <span class="category">Jeans</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="jeans">
+          <div class="product-card-image">
+            <img src="images/category-jeans.png" alt="Regular Fit Classic Blue Jeans" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Regular Fit Classic Blue</h3>
+            <span class="category">Jeans</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="jeans">
+          <div class="product-card-image">
+            <img src="images/category-jeans.png" alt="Straight Fit Black Jeans" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Straight Fit Black Denim</h3>
+            <span class="category">Jeans</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <!-- Shirts -->
+        <div class="product-card fade-in" data-category="shirts">
+          <span class="product-badge badge-hot">Hot</span>
+          <div class="product-card-image">
+            <img src="images/category-shirts.png" alt="Casual Check Shirt" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Classic Check Shirt</h3>
+            <span class="category">Casual Shirts</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="shirts">
+          <div class="product-card-image">
+            <img src="images/category-shirts.png" alt="Linen Casual Shirt" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Linen Casual Shirt</h3>
+            <span class="category">Casual Shirts</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <!-- T-Shirts -->
+        <div class="product-card fade-in" data-category="tshirts">
+          <span class="product-badge badge-new">New</span>
+          <div class="product-card-image">
+            <img src="images/category-tshirts.png" alt="Round Neck Graphic Tee" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Round Neck Graphic Tee</h3>
+            <span class="category">T-Shirts</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="tshirts">
+          <div class="product-card-image">
+            <img src="images/category-tshirts.png" alt="Polo T-Shirt" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Classic Polo T-Shirt</h3>
+            <span class="category">T-Shirts</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="tshirts">
+          <span class="product-badge badge-hot">Hot</span>
+          <div class="product-card-image">
+            <img src="images/category-tshirts.png" alt="Henley T-Shirt" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Henley Neck Tee</h3>
+            <span class="category">T-Shirts</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <!-- Daily Wear -->
+        <div class="product-card fade-in" data-category="daily">
+          <div class="product-card-image">
+            <img src="images/category-everyday.png" alt="Everyday Cotton Set" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Everyday Cotton Set</h3>
+            <span class="category">Daily Wear</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="daily">
+          <div class="product-card-image">
+            <img src="images/category-everyday.png" alt="Comfort Track Pants" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Comfort Track Pants</h3>
+            <span class="category">Daily Wear</span>
+            <p class="price-tag">Price available in-store</p>
+          </div>
+        </div>
+
+        <!-- Budget Combos -->
+        <div class="product-card fade-in" data-category="combo">
+          <span class="product-badge badge-hot">Hot</span>
+          <div class="product-card-image">
+            <img src="images/category-casualwear.png" alt="9 Items Combo Pack" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>9 Items Combo Pack</h3>
+            <span class="category">Budget Combos</span>
+            <p class="price-tag" style="color:var(--gold);font-weight:600;">🔥 Any 9 Items for ₹999</p>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="combo">
+          <div class="product-card-image">
+            <img src="images/category-casualwear.png" alt="Mix & Match Casual Set" />
+            <div class="quick-view"><span>Quick View</span></div>
+          </div>
+          <div class="product-card-info">
+            <h3>Mix & Match Casual Set</h3>
+            <span class="category">Budget Combos</span>
+            <p class="price-tag" style="color:var(--gold);font-weight:600;">🔥 Special Combo Price</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CTA -->
+      <div class="text-center fade-in" style="margin-top:56px;">
+        <p style="color:var(--gray);margin-bottom:18px;">Want to see more? Visit our store for the full collection!</p>
+        <a href="https://maps.google.com/?q=G37V+GJ+Aruppukkottai" target="_blank" class="btn btn-primary">
+          <i class="fas fa-store"></i> Visit Store
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Jeans<span>Park</span></a>
+          <p>Premium style at affordable prices. Your trusted fashion destination in Aruppukkottai.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="collections.html">Collections</a>
+          <a href="offers.html">Offers</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <a href="collections.html">Jeans</a>
+          <a href="collections.html">T-Shirts</a>
+          <a href="collections.html">Shirts</a>
+          <a href="collections.html">Casual Wear</a>
+          <a href="collections.html">Daily Wear</a>
+        </div>
+        <div class="footer-col">
+          <h4>Store Info</h4>
+          <p>📍 Nallur Muslim Middle St, P.Puliampatti, Aruppukkottai</p>
+          <p>🕒 9:30 AM – 8:30 PM</p>
+          <p>⭐ 4.5 Rating on Google</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Jeans Park. All Rights Reserved.</p>
+        <p>Designed with ❤️ for Aruppukkottai</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/" target="_blank" class="whatsapp-fab" id="whatsappFab" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
